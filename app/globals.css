@@ -1,3 +1,19 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+html { background: #050507; color-scheme: dark; }
+body {
+  min-height: 100dvh;
+  background:
+    radial-gradient(60rem 40rem at 10% -10%, rgba(99,102,241,.28), transparent 60%),
+    radial-gradient(50rem 36rem at 95% 10%, rgba(236,72,153,.18), transparent 60%),
+    radial-gradient(55rem 40rem at 50% 110%, rgba(16,185,129,.20), transparent 60%),
+    #050507;
+  background-attachment: fixed;
+  -webkit-font-smoothing: antialiased;
+}
+::selection { background: rgba(129,140,248,.4); }
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-thumb { background: rgba(255,255,255,.15); border-radius: 9999px; }
+@media (prefers-reduced-motion: reduce) { * { transition-duration: .01ms !important; } }

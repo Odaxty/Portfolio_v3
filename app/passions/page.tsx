@@ -51,7 +51,7 @@ export default function Passions() {
   }[lang as "fr" | "en"];;
 
   return (
-    <main className="min-h-screen bg-neutral-950 text-white p-4 md:p-8 flex justify-center">
+    <main className="min-h-screen text-white p-4 md:p-8 flex justify-center overflow-x-hidden">
       <div className="max-w-5xl w-full flex flex-col gap-6">
         
         <div className="mb-4">
@@ -167,7 +167,7 @@ export default function Passions() {
                
                <div className="mt-6 relative z-10">
                  <Link 
-                   href="https://theo.chauviere.eu" 
+                   href="https://tdf.chauviere.eu" 
                    target="_blank"
                    className="inline-flex items-center justify-center w-full bg-green-600 hover:bg-green-700 text-white font-bold py-3 px-4 rounded-xl transition-all"
                  >

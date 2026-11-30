@@ -136,8 +136,35 @@ export const projectsEn: Project[] = [
       { name: "Deployment on OVH and FTP transfer via FileZilla" },
     ],
     video: "https://youtu.be/WOdDZQLTLTo",
-    lien: "https://theo.chauviere.eu",
+    lien: "https://tdf.chauviere.eu",
   },
+  {
+  id: 11,
+  title: "Tanapp",
+  category: "app",
+  description:
+    "Tanapp is a web application built with Next.js that allows users to check real-time bus arrival times in the city of Nantes.",
+  tech: ["Next.js", "React", "JavaScript", "HTML", "CSS", "REST API"],
+  year: "2nd year of Computer Science degree",
+  listecapture: [
+    "/assets/videos/Tanapp/1.png",
+    "/assets/videos/Tanapp/2.png",
+    "/assets/videos/Tanapp/3.png",
+    "/assets/videos/Tanapp/4.png"
+  ],
+  duration: "1 month",
+  team: "4 people",
+  context:
+    "This project was developed during the third semester of our Computer Science degree. The objective was to build a React-based application that consumes real-time public data from a REST API. We decided to use the public transportation API of the city of Nantes to create a practical tool that allows users to quickly access live bus schedules.",
+  features: [
+    { name: "Understanding and parsing JSON data returned by the API" },
+    { name: "Development of a search system for bus stops and lines" },
+    { name: "Implementation of a favorites system to save frequent stops" },
+    { name: "State management and real-time data updates using React" },
+    { name: "Testing phase, debugging, and performance optimization" }
+  ],
+  lien: "https://tanapp-zeta.vercel.app/",
+},
   {
     id: 3,
     title: "Sublime",

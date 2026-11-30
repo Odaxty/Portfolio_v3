@@ -8,7 +8,7 @@ export default function ProjectsPage() {
   const { projects, t } = useLanguage(); 
 
   return (
-    <main className="min-h-screen bg-neutral-950 text-white p-8">
+    <main className="min-h-screen text-white p-4 md:p-8 overflow-x-hidden">
       <div className="max-w-6xl mx-auto mb-8 flex items-center justify-between">
         <h1 className="text-4xl font-bold">{t.all_projects}</h1>
         <Link href="/" className="px-4 py-2 rounded-full bg-neutral-800 hover:bg-neutral-700 transition-colors text-sm">
